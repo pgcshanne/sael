@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriLink - Complete Use Case Diagrams (All 15)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #000;
+            font-size: 24px;
+            margin-bottom: 40px;
+            font-weight: bold;
+            border-bottom: 3px solid #000;
+            padding-bottom: 15px;
+        }
+        
+        h2 {
+            color: #000;
+            font-size: 18px;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .use-case-section {
+            margin-bottom: 80px;
+            page-break-inside: avoid;
+        }
+        
+        .diagram-wrapper {
+            width: 100%;
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+        }
+        
+        svg {
+            border: 2px solid #000;
+            background: white;
+        }
+        
+        .use-case-oval {
+            fill: white;
+            stroke: black;
+            stroke-width: 2;
+        }
+        
+        .sub-use-case-oval {
+            fill: white;
+            stroke: black;
+            stroke-width: 1.5;
+        }
+        
+        .line {
+            stroke: black;
+            stroke-width: 2;
+            fill: none;
+        }
+        
+        .include-line {
+            stroke: black;
+            stroke-width: 1.5;
+            fill: none;
+        }
+        
+        .extended-line {
+            stroke: black;
+            stroke-width: 1.5;
+            fill: none;
+            stroke-dasharray: 5, 5;
+        }
+        
+        .use-case-text {
+            font-family: 'Times New Roman', serif;
+            font-size: 14px;
+            text-anchor: middle;
+            fill: black;
+        }
+        
+        .actor-text {
+            font-family: 'Times New Roman', serif;
+            font-size: 14px;
+            text-anchor: middle;
+            fill: black;
+        }
+        
+        .label-text {
+            font-family: 'Times New Roman', serif;
+            font-size: 12px;
+            font-style: italic;
+            fill: black;
+        }
+        
+        .figure-caption {
+            text-align: center;
+            font-family: 'Times New Roman', serif;
+            font-size: 14px;
+            font-style: italic;
+            margin-top: 20px;
+            color: #000;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        table th {
+            background-color: #e8e8e8;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #000;
+            width: 30%;
+        }
+        
+        table td {
+            padding: 12px;
+            border: 1px solid #000;
+            background-color: white;
+        }
+        
+        .table-caption {
+            text-align: center;
+            font-family: 'Times New Roman', serif;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+        
+        @media print {
+            body { background-color: white; }
+            .use-case-section { page-break-after: always; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AGRILINK: COMPLETE USE CASE DIAGRAMS (ALL 15)</h1>
+        
+        <!-- USE CASE 1: Request Farmer Account -->
+        <div class="use-case-section">
+            <h2>Figure 4: Use Case Diagram - Request Farmer Account</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="420" cy="120" rx="120" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">Request Farmer</text>
+                    <text x="420" y="135" class="use-case-text">Account</text>
+                    
+                    <line x1="110" y1="200" x2="300" y2="120" class="line"/>
+                    
+                    <line x1="350" y1="160" x2="280" y2="240" class="include-line"/>
+                    <text x="280" y="190" class="label-text">«include»</text>
+                    
+                    <line x1="490" y1="160" x2="530" y2="240" class="include-line"/>
+                    <text x="530" y="190" class="label-text">«include»</text>
+                    
+                    <ellipse cx="250" cy="270" rx="90" ry="35" class="sub-use-case-oval"/>
+                    <text x="250" y="265" class="use-case-text" font-size="12">Input Farmer</text>
+                    <text x="250" y="280" class="use-case-text" font-size="12">Information</text>
+                    
+                    <ellipse cx="550" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="550" y="265" class="use-case-text" font-size="12">Request</text>
+                    <text x="550" y="280" class="use-case-text" font-size="12">Confirmation</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 4: Use Case Diagram for Request Farmer Account</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the farmer to input their information and receive request confirmation to successfully request a farmer account.
+            </p>
+            
+            <div class="table-caption">Table 1: Use Case Scenario for Request Farmer Account</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Request Farmer Account</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>The farmer wants to request account</td></tr>
+                <tr><th>Triggering Event:</th><td>To have request account</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input Farmer Information, Request Confirmation</td></tr>
+                <tr><th>Pre-condition:</th><td>User must exist.</td></tr>
+                <tr><th>Post-condition:</th><td>User account must be created.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 2: Farmer Account Registration -->
+        <div class="use-case-section">
+            <h2>Figure 5: Use Case Diagram - Farmer Account Registration</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="750" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="530" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <ellipse cx="445" cy="120" rx="130" ry="40" class="use-case-oval"/>
+                    <text x="445" y="115" class="use-case-text">Farmer Account</text>
+                    <text x="445" y="130" class="use-case-text">Registration</text>
+                    
+                    <line x1="110" y1="200" x2="320" y2="130" class="line"/>
+                    
+                    <!-- Include relationships (solid lines with arrows pointing FROM use case TO included) -->
+                    <line x1="360" y1="155" x2="280" y2="235" class="include-line"/>
+                    <polygon points="280,235 286,230 284,237" fill="black"/>
+                    <text x="280" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="445" y1="160" x2="445" y2="230" class="include-line"/>
+                    <polygon points="445,230 450,224 440,224" fill="black"/>
+                    <text x="455" y="195" class="label-text">«include»</text>
+                    
+                    <!-- Extend relationship (dashed line with arrow pointing FROM extending TO base) -->
+                    <line x1="600" y1="235" x2="530" y2="155" class="extended-line"/>
+                    <polygon points="530,155 536,161 533,168" fill="black"/>
+                    <text x="580" y="185" class="label-text">«extend»</text>
+                    
+                    <ellipse cx="260" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="260" y="265" class="use-case-text" font-size="12">Input Farmer</text>
+                    <text x="260" y="280" class="use-case-text" font-size="12">Information</text>
+                    
+                    <ellipse cx="445" cy="270" rx="90" ry="35" class="sub-use-case-oval"/>
+                    <text x="445" y="265" class="use-case-text" font-size="12">Confirmation</text>
+                    <text x="445" y="280" class="use-case-text" font-size="12">Account Creation</text>
+                    
+                    <ellipse cx="620" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="620" y="265" class="use-case-text" font-size="12">Update Farmer</text>
+                    <text x="620" y="280" class="use-case-text" font-size="12">Information</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 5: Use Case Diagram for Farmer Account Registration</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the admin to input farmer information and receive confirmation of account creation to successfully register a farmer account. Additionally, the admin may optionally update farmer information during the registration process.
+            </p>
+            
+            <div class="table-caption">Table 2: Use Case Scenario for Farmer Account Registration</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Farmer Account Registration</td></tr>
+                <tr><th>Actors:</th><td>Admin</td></tr>
+                <tr><th>Description:</th><td>Admin wants to register a farmer account in the system.</td></tr>
+                <tr><th>Triggering Event:</th><td>To register a farmer account</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input Farmer information, Confirmation Farmer credentials, Update Farmer information</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer must exist</td></tr>
+                <tr><th>Post-condition:</th><td>Farmer account successfully registered</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 3: Login -->
+        <div class="use-case-section">
+            <h2>Figure 6: Use Case Diagram - Login</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="560" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <circle cx="780" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="180" x2="780" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="200" x2="750" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="200" x2="810" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="240" x2="750" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="240" x2="810" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="780" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="460" cy="120" rx="80" ry="40" class="use-case-oval"/>
+                    <text x="460" y="127" class="use-case-text">Login</text>
+                    
+                    <line x1="110" y1="200" x2="385" y2="130" class="line"/>
+                    <line x1="750" y1="200" x2="535" y2="130" class="line"/>
+                    
+                    <!-- Include relationships (solid lines) -->
+                    <line x1="410" y1="155" x2="320" y2="235" class="include-line"/>
+                    <polygon points="320,235 326,230 324,237" fill="black"/>
+                    <text x="320" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="460" y1="160" x2="460" y2="230" class="include-line"/>
+                    <polygon points="460,230 465,224 455,224" fill="black"/>
+                    <text x="470" y="195" class="label-text">«include»</text>
+                    
+                    <!-- Extend relationship (dashed line) -->
+                    <line x1="590" y1="235" x2="510" y2="155" class="extended-line"/>
+                    <polygon points="510,155 516,161 513,168" fill="black"/>
+                    <text x="570" y="185" class="label-text">«extend»</text>
+                    
+                    <ellipse cx="300" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="300" y="265" class="use-case-text" font-size="12">Input Login</text>
+                    <text x="300" y="280" class="use-case-text" font-size="12">Credentials</text>
+                    
+                    <ellipse cx="460" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="460" y="265" class="use-case-text" font-size="12">Verify</text>
+                    <text x="460" y="280" class="use-case-text" font-size="12">Credentials</text>
+                    
+                    <ellipse cx="610" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="610" y="265" class="use-case-text" font-size="12">Update</text>
+                    <text x="610" y="280" class="use-case-text" font-size="12">Credentials</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 6: Use Case Diagram for Login</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the admin's or farmer's credentials to log in. The system must input login credentials and verify them. Optionally, users may update their credentials if needed.
+            </p>
+            
+            <div class="table-caption">Table 3: Use Case Scenario for Login</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Login</td></tr>
+                <tr><th>Actors:</th><td>Admin, Farmer</td></tr>
+                <tr><th>Description:</th><td>The admin/farmer wants to log in to the platform</td></tr>
+                <tr><th>Triggering Event:</th><td>To access the platform</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input Admin/Farmer credentials, Verify Admin/Farmer credentials, Update Admin/Farmer credential</td></tr>
+                <tr><th>Pre-condition:</th><td>Admin/Farmer credentials must be verified</td></tr>
+                <tr><th>Post-condition:</th><td>Admin credentials successfully verified.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 4: Update Farmer Account -->
+        <div class="use-case-section">
+            <h2>Figure 7: Use Case Diagram - Update Farmer Account</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <ellipse cx="420" cy="120" rx="110" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">Update Farmer</text>
+                    <text x="420" y="135" class="use-case-text">Account</text>
+                    
+                    <line x1="110" y1="200" x2="315" y2="130" class="line"/>
+                    
+                    <line x1="360" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="480" y1="155" x2="530" y2="235" class="include-line"/>
+                    <text x="530" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="90" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Input Farmer</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Account Information</text>
+                    
+                    <ellipse cx="550" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="550" y="265" class="use-case-text" font-size="12">Confirmation</text>
+                    <text x="550" y="280" class="use-case-text" font-size="12">Account Update</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 7: Use Case Diagram for Update Farmer Account</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the admin to input farmer account information and receive confirmation to successfully update a farmer account in the system.
+            </p>
+            
+            <div class="table-caption">Table 4: Use Case Scenario for Update Farmer Account</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Update Farmer Account</td></tr>
+                <tr><th>Actors:</th><td>Admin</td></tr>
+                <tr><th>Description:</th><td>Allows admin to Update farmer information to the system.</td></tr>
+                <tr><th>Triggering Event:</th><td>To update farmer account</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input farmer account Information, Confirmation update farmer account Information</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer information must exist.</td></tr>
+                <tr><th>Post-condition:</th><td>Farmer information successfully updated.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 5: Delete Farmer Account -->
+        <div class="use-case-section">
+            <h2>Figure 8: Use Case Diagram - Delete Farmer Account</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <ellipse cx="420" cy="120" rx="110" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">Delete Farmer</text>
+                    <text x="420" y="135" class="use-case-text">Account</text>
+                    
+                    <line x1="110" y1="200" x2="315" y2="130" class="line"/>
+                    
+                    <line x1="360" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="480" y1="155" x2="530" y2="235" class="include-line"/>
+                    <text x="530" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="90" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Input Farmer</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Account Information</text>
+                    
+                    <ellipse cx="550" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="550" y="265" class="use-case-text" font-size="12">Confirmation for</text>
+                    <text x="550" y="280" class="use-case-text" font-size="12">Account Deletion</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 8: Use Case Diagram for Delete Farmer Account</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the admin to input farmer account information and receive confirmation for account deletion to successfully delete a farmer account from the system.
+            </p>
+            
+            <div class="table-caption">Table 5: Use Case Scenario for Delete Farmer Account</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Delete Farmer Account</td></tr>
+                <tr><th>Actors:</th><td>Admin</td></tr>
+                <tr><th>Description:</th><td>Allows admin to delete farmer accounts to the system.</td></tr>
+                <tr><th>Triggering Event:</th><td>To delete farmer account</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input farmer account Information, Confirmation for account deletion</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer Account must exist.</td></tr>
+                <tr><th>Post-condition:</th><td>Farmer Account successfully deleted.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 6: Upload Crop Image -->
+        <div class="use-case-section">
+            <h2>Figure 9: Use Case Diagram - Upload Crop Image</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="600" height="350" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="380" height="250" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="140" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="160" x2="80" y2="210" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="50" y2="200" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="110" y2="200" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="210" x2="50" y2="250" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="210" x2="110" y2="250" stroke="black" stroke-width="2"/>
+                    <text x="80" y="280" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="370" cy="120" rx="100" ry="40" class="use-case-oval"/>
+                    <text x="370" y="120" class="use-case-text">Upload Crop</text>
+                    <text x="370" y="135" class="use-case-text">Image</text>
+                    
+                    <line x1="110" y1="170" x2="270" y2="125" class="line"/>
+                    
+                    <line x1="370" y1="160" x2="370" y2="215" class="include-line"/>
+                    <text x="385" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="370" cy="245" rx="85" ry="30" class="sub-use-case-oval"/>
+                    <text x="370" y="245" class="use-case-text" font-size="12">Crop Image</text>
+                    <text x="370" y="258" class="use-case-text" font-size="12">Data</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 9: Use Case Diagram for Upload Crop Image</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the farmer to provide crop image data to successfully upload a crop image for disease detection analysis.
+            </p>
+            
+            <div class="table-caption">Table 6: Use Case Scenario for Upload Crop Image</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Upload Crop Image</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>The farmer uploads crop images for disease analysis</td></tr>
+                <tr><th>Triggering Event:</th><td>To detect crop diseases</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Crop Image Data</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer must be logged in.</td></tr>
+                <tr><th>Post-condition:</th><td>Crop image uploaded successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 7: AI Disease Detection -->
+        <div class="use-case-section">
+            <h2>Figure 10: Use Case Diagram - AI Disease Detection</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="600" height="350" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="380" height="250" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="140" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="160" x2="80" y2="210" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="50" y2="200" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="110" y2="200" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="210" x2="50" y2="250" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="210" x2="110" y2="250" stroke="black" stroke-width="2"/>
+                    <text x="80" y="280" class="actor-text">System</text>
+                    
+                    <ellipse cx="370" cy="120" rx="100" ry="40" class="use-case-oval"/>
+                    <text x="370" y="120" class="use-case-text">AI Disease</text>
+                    <text x="370" y="135" class="use-case-text">Detection</text>
+                    
+                    <line x1="110" y1="170" x2="270" y2="125" class="line"/>
+                    
+                    <line x1="370" y1="160" x2="370" y2="215" class="include-line"/>
+                    <text x="385" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="370" cy="245" rx="85" ry="30" class="sub-use-case-oval"/>
+                    <text x="370" y="245" class="use-case-text" font-size="12">Disease Analysis</text>
+                    <text x="370" y="258" class="use-case-text" font-size="12">Results</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 10: Use Case Diagram for AI Disease Detection</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the system automatically processes uploaded crop images to detect diseases and provide analysis results to the farmer.
+            </p>
+            
+            <div class="table-caption">Table 7: Use Case Scenario for AI Disease Detection</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>AI Disease Detection</td></tr>
+                <tr><th>Actors:</th><td>System</td></tr>
+                <tr><th>Description:</th><td>The system detects crop diseases by analyzing data.</td></tr>
+                <tr><th>Triggering Event:</th><td>Crop image uploaded</td></tr>
+                <tr><th>Trigger Type:</th><td>☐ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☑ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Crop Disease Sensor Data</td></tr>
+                <tr><th>Pre-condition:</th><td>Crop image must be uploaded in the system.</td></tr>
+                <tr><th>Post-condition:</th><td>Detecting crop diseases successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 8: View Weather Forecast -->
+        <div class="use-case-section">
+            <h2>Figure 11: Use Case Diagram - View Weather Forecast</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="420" cy="120" rx="110" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">View Weather</text>
+                    <text x="420" y="135" class="use-case-text">Forecast</text>
+                    
+                    <line x1="110" y1="200" x2="310" y2="130" class="line"/>
+                    
+                    <line x1="370" y1="155" x2="300" y2="235" class="include-line"/>
+                    <text x="300" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="470" y1="155" x2="520" y2="235" class="include-line"/>
+                    <text x="520" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="280" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="280" y="265" class="use-case-text" font-size="12">Weather</text>
+                    <text x="280" y="280" class="use-case-text" font-size="12">Location Data</text>
+                    
+                    <ellipse cx="540" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="540" y="265" class="use-case-text" font-size="12">Display Weather</text>
+                    <text x="540" y="280" class="use-case-text" font-size="12">Forecast</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 11: Use Case Diagram for View Weather Forecast</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the farmer to provide weather location data and then displays the weather forecast to help farmers make informed agricultural decisions.
+            </p>
+            
+            <div class="table-caption">Table 8: Use Case Scenario for View Weather Forecast</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>View Weather Forecast</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>The farmer views localized weather forecast data</td></tr>
+                <tr><th>Triggering Event:</th><td>To access weather information</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Weather Location Data, Display Weather Forecast</td></tr>
+                <tr><th>Pre-condition:</th><td>Location data must be provided.</td></tr>
+                <tr><th>Post-condition:</th><td>Weather forecast displayed successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 9: Create Seed Listing -->
+        <div class="use-case-section">
+            <h2>Figure 12: Use Case Diagram - Create Seed Listing</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="420" cy="120" rx="110" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">Create Seed</text>
+                    <text x="420" y="135" class="use-case-text">Listing</text>
+                    
+                    <line x1="110" y1="200" x2="315" y2="130" class="line"/>
+                    
+                    <line x1="370" y1="155" x2="300" y2="235" class="include-line"/>
+                    <text x="300" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="470" y1="155" x2="520" y2="235" class="include-line"/>
+                    <text x="520" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="280" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="280" y="265" class="use-case-text" font-size="12">Input Seed</text>
+                    <text x="280" y="280" class="use-case-text" font-size="12">Information</text>
+                    
+                    <ellipse cx="540" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="540" y="265" class="use-case-text" font-size="12">Listing</text>
+                    <text x="540" y="280" class="use-case-text" font-size="12">Confirmation</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 12: Use Case Diagram for Create Seed Listing</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the farmer to input seed information and receive listing confirmation to successfully create a seed listing for the community seed exchange.
+            </p>
+            
+            <div class="table-caption">Table 9: Use Case Scenario for Create Seed Listing</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Create Seed Listing</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>Farmer creates a listing of available seeds for exchange</td></tr>
+                <tr><th>Triggering Event:</th><td>To share or trade seeds</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input Seed Information, Listing Confirmation</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer must be logged in.</td></tr>
+                <tr><th>Post-condition:</th><td>Seed listing created successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 10: Browse & Request Seeds -->
+        <div class="use-case-section">
+            <h2>Figure 13: Use Case Diagram - Browse & Request Seeds</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="750" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="530" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="445" cy="120" rx="120" ry="40" class="use-case-oval"/>
+                    <text x="445" y="120" class="use-case-text">Browse & Request</text>
+                    <text x="445" y="135" class="use-case-text">Seeds</text>
+                    
+                    <line x1="110" y1="200" x2="330" y2="130" class="line"/>
+                    
+                    <line x1="370" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="445" y1="160" x2="445" y2="230" class="include-line"/>
+                    <text x="455" y="195" class="label-text">«include»</text>
+                    
+                    <line x1="520" y1="155" x2="590" y2="235" class="include-line"/>
+                    <text x="590" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Browse Seed</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Listings</text>
+                    
+                    <ellipse cx="445" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="445" y="265" class="use-case-text" font-size="12">Request</text>
+                    <text x="445" y="280" class="use-case-text" font-size="12">Seeds</text>
+                    
+                    <ellipse cx="610" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="610" y="265" class="use-case-text" font-size="12">Exchange</text>
+                    <text x="610" y="280" class="use-case-text" font-size="12">Confirmation</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 13: Use Case Diagram for Browse & Request Seeds</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform allows farmers to browse available seed listings, request seeds from other farmers, and receive exchange confirmation for successful seed exchange transactions.
+            </p>
+            
+            <div class="table-caption">Table 10: Use Case Scenario for Browse & Request Seeds</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Browse & Request Seeds</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>Farmer browses available seeds and requests exchange</td></tr>
+                <tr><th>Triggering Event:</th><td>To obtain needed seeds</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Browse Seed Listings, Request Seeds, Exchange Confirmation</td></tr>
+                <tr><th>Pre-condition:</th><td>Seed listings must exist.</td></tr>
+                <tr><th>Post-condition:</th><td>Seed request submitted successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 11: Access Training Modules -->
+        <div class="use-case-section">
+            <h2>Figure 14: Use Case Diagram - Access Training Modules</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="750" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="530" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="445" cy="120" rx="120" ry="40" class="use-case-oval"/>
+                    <text x="445" y="120" class="use-case-text">Access Training</text>
+                    <text x="445" y="135" class="use-case-text">Modules</text>
+                    
+                    <line x1="110" y1="200" x2="330" y2="130" class="line"/>
+                    
+                    <line x1="370" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="445" y1="160" x2="445" y2="230" class="include-line"/>
+                    <text x="455" y="195" class="label-text">«include»</text>
+                    
+                    <line x1="520" y1="155" x2="590" y2="235" class="include-line"/>
+                    <text x="590" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Verify</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Access</text>
+                    
+                    <ellipse cx="445" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="445" y="265" class="use-case-text" font-size="12">Display Training</text>
+                    <text x="445" y="280" class="use-case-text" font-size="12">Content</text>
+                    
+                    <ellipse cx="610" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="610" y="265" class="use-case-text" font-size="12">Track</text>
+                    <text x="610" y="280" class="use-case-text" font-size="12">Progress</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 14: Use Case Diagram for Access Training Modules</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the system to verify farmer access, display training content on climate-smart farming practices, and track progress throughout the learning modules.
+            </p>
+            
+            <div class="table-caption">Table 11: Use Case Scenario for Access Training Modules</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Access Training Modules</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>Farmer accesses training content on climate-smart farming</td></tr>
+                <tr><th>Triggering Event:</th><td>To learn sustainable farming practices</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Verify Access, Display Training Content, Track Progress</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer must be enrolled.</td></tr>
+                <tr><th>Post-condition:</th><td>Training content accessed successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 12: Marketplace Transactions -->
+        <div class="use-case-section">
+            <h2>Figure 15: Use Case Diagram - Marketplace Transactions</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="750" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="530" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="445" cy="120" rx="120" ry="40" class="use-case-oval"/>
+                    <text x="445" y="120" class="use-case-text">Marketplace</text>
+                    <text x="445" y="135" class="use-case-text">Transactions</text>
+                    
+                    <line x1="110" y1="200" x2="330" y2="130" class="line"/>
+                    
+                    <line x1="370" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="445" y1="160" x2="445" y2="230" class="include-line"/>
+                    <text x="455" y="195" class="label-text">«include»</text>
+                    
+                    <line x1="520" y1="155" x2="590" y2="235" class="include-line"/>
+                    <text x="590" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Input Transaction</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Details</text>
+                    
+                    <ellipse cx="445" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="445" y="265" class="use-case-text" font-size="12">Process</text>
+                    <text x="445" y="280" class="use-case-text" font-size="12">Payment</text>
+                    
+                    <ellipse cx="610" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="610" y="265" class="use-case-text" font-size="12">Transaction</text>
+                    <text x="610" y="280" class="use-case-text" font-size="12">Confirmation</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 15: Use Case Diagram for Marketplace Transactions</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires farmers to input transaction details, process payment for agricultural products, and receive transaction confirmation to complete marketplace transactions.
+            </p>
+            
+            <div class="table-caption">Table 12: Use Case Scenario for Marketplace Transactions</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Marketplace Transactions</td></tr>
+                <tr><th>Actors:</th><td>Farmer</td></tr>
+                <tr><th>Description:</th><td>Farmer conducts buying and selling of agricultural products</td></tr>
+                <tr><th>Triggering Event:</th><td>To buy or sell agricultural products</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Input Transaction Details, Process Payment, Transaction Confirmation</td></tr>
+                <tr><th>Pre-condition:</th><td>Farmer must be logged in.</td></tr>
+                <tr><th>Post-condition:</th><td>Transaction completed successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 13: Generate Reports -->
+        <div class="use-case-section">
+            <h2>Figure 16: Use Case Diagram - Generate Reports</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="560" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <circle cx="780" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="180" x2="780" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="200" x2="750" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="200" x2="810" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="240" x2="750" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="780" y1="240" x2="810" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="780" y="310" class="actor-text">Farmer</text>
+                    
+                    <ellipse cx="460" cy="120" rx="100" ry="40" class="use-case-oval"/>
+                    <text x="460" y="120" class="use-case-text">Generate</text>
+                    <text x="460" y="135" class="use-case-text">Reports</text>
+                    
+                    <line x1="110" y1="200" x2="365" y2="130" class="line"/>
+                    <line x1="750" y1="200" x2="555" y2="130" class="line"/>
+                    
+                    <line x1="400" y1="155" x2="320" y2="235" class="include-line"/>
+                    <text x="320" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="460" y1="160" x2="460" y2="230" class="include-line"/>
+                    <text x="470" y="195" class="label-text">«include»</text>
+                    
+                    <line x1="520" y1="155" x2="590" y2="235" class="include-line"/>
+                    <text x="590" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="300" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="300" y="265" class="use-case-text" font-size="12">Select Report</text>
+                    <text x="300" y="280" class="use-case-text" font-size="12">Parameters</text>
+                    
+                    <ellipse cx="460" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="460" y="265" class="use-case-text" font-size="12">Aggregate</text>
+                    <text x="460" y="280" class="use-case-text" font-size="12">Data</text>
+                    
+                    <ellipse cx="610" cy="270" rx="75" ry="35" class="sub-use-case-oval"/>
+                    <text x="610" y="265" class="use-case-text" font-size="12">Display</text>
+                    <text x="610" y="280" class="use-case-text" font-size="12">Report</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 16: Use Case Diagram for Generate Reports</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform allows both admins and farmers to select report parameters, aggregate relevant data from the system, and display comprehensive reports on agricultural activities and system analytics.
+            </p>
+            
+            <div class="table-caption">Table 13: Use Case Scenario for Generate Reports</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Generate Reports</td></tr>
+                <tr><th>Actors:</th><td>Admin, Farmer</td></tr>
+                <tr><th>Description:</th><td>The admin/farmer wants to generate reports</td></tr>
+                <tr><th>Triggering Event:</th><td>To generate the reports</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Select Report Parameters, Aggregate Data, Display Report</td></tr>
+                <tr><th>Pre-condition:</th><td>Data must exist.</td></tr>
+                <tr><th>Post-condition:</th><td>Report successfully generated.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 14: Monitor System Activity -->
+        <div class="use-case-section">
+            <h2>Figure 17: Use Case Diagram - Monitor System Activity</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <ellipse cx="420" cy="120" rx="120" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">Monitor System</text>
+                    <text x="420" y="135" class="use-case-text">Activity</text>
+                    
+                    <line x1="110" y1="200" x2="305" y2="130" class="line"/>
+                    
+                    <line x1="360" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="480" y1="155" x2="530" y2="235" class="include-line"/>
+                    <text x="530" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="80" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Track User</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Actions</text>
+                    
+                    <ellipse cx="550" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="550" y="265" class="use-case-text" font-size="12">Display Activity</text>
+                    <text x="550" y="280" class="use-case-text" font-size="12">Logs</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 17: Use Case Diagram for Monitor System Activity</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the admin to track user actions and display activity logs to ensure system security, monitor performance, and maintain oversight of platform operations.
+            </p>
+            
+            <div class="table-caption">Table 14: Use Case Scenario for Monitor System Activity</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>Monitor System Activity</td></tr>
+                <tr><th>Actors:</th><td>Admin</td></tr>
+                <tr><th>Description:</th><td>Admin monitors user actions and system events</td></tr>
+                <tr><th>Triggering Event:</th><td>To ensure system security and performance</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Track User Actions, Display Activity Logs</td></tr>
+                <tr><th>Pre-condition:</th><td>Admin must be logged in.</td></tr>
+                <tr><th>Post-condition:</th><td>System activity monitored successfully.</td></tr>
+            </table>
+        </div>
+        
+        <!-- USE CASE 15: View Analytics Dashboard -->
+        <div class="use-case-section">
+            <h2>Figure 18: Use Case Diagram - View Analytics Dashboard</h2>
+            
+            <div class="diagram-wrapper">
+                <svg width="700" height="400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="180" y="50" width="480" height="300" fill="none" stroke="black" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="160" r="20" fill="none" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="180" x2="80" y2="240" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="50" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="200" x2="110" y2="220" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="50" y2="280" stroke="black" stroke-width="2"/>
+                    <line x1="80" y1="240" x2="110" y2="280" stroke="black" stroke-width="2"/>
+                    <text x="80" y="310" class="actor-text">Admin</text>
+                    
+                    <ellipse cx="420" cy="120" rx="120" ry="40" class="use-case-oval"/>
+                    <text x="420" y="120" class="use-case-text">View Analytics</text>
+                    <text x="420" y="135" class="use-case-text">Dashboard</text>
+                    
+                    <line x1="110" y1="200" x2="305" y2="130" class="line"/>
+                    
+                    <line x1="360" y1="155" x2="290" y2="235" class="include-line"/>
+                    <text x="290" y="185" class="label-text">«include»</text>
+                    
+                    <line x1="480" y1="155" x2="530" y2="235" class="include-line"/>
+                    <text x="530" y="185" class="label-text">«include»</text>
+                    
+                    <ellipse cx="270" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="270" y="265" class="use-case-text" font-size="12">Aggregate System</text>
+                    <text x="270" y="280" class="use-case-text" font-size="12">Data</text>
+                    
+                    <ellipse cx="550" cy="270" rx="85" ry="35" class="sub-use-case-oval"/>
+                    <text x="550" y="265" class="use-case-text" font-size="12">Display Analytics</text>
+                    <text x="550" y="280" class="use-case-text" font-size="12">Dashboard</text>
+                </svg>
+            </div>
+            
+            <div class="figure-caption">Figure 18: Use Case Diagram for View Analytics Dashboard</div>
+            
+            <p style="text-align: justify; margin: 20px 0; line-height: 1.6;">
+                It shows that the platform requires the admin to aggregate system data from various sources and display a comprehensive analytics dashboard showing disease detection statistics, seed exchange analytics, weather data, and training progress reports.
+            </p>
+            
+            <div class="table-caption">Table 15: Use Case Scenario for View Analytics Dashboard</div>
+            
+            <table>
+                <tr><th>Use Case Name:</th><td>View Analytics Dashboard</td></tr>
+                <tr><th>Actors:</th><td>Admin</td></tr>
+                <tr><th>Description:</th><td>Admin accesses consolidated reports and visualizations</td></tr>
+                <tr><th>Triggering Event:</th><td>To view system-wide analytics</td></tr>
+                <tr><th>Trigger Type:</th><td>☑ External &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☐ Temporal</td></tr>
+                <tr><th>Related Use Case:</th><td>Aggregate System Data, Display Analytics Dashboard</td></tr>
+                <tr><th>Pre-condition:</th><td>Admin must be logged in.</td></tr>
+                <tr><th>Post-condition:</th><td>Analytics dashboard displayed successfully.</td></tr>
+            </table>
+        </div>
+        
+    </div>
+</body>
+</html>
